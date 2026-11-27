@@ -4,7 +4,7 @@
 ================================= */
 
 * {
-       box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 html,
@@ -227,7 +227,6 @@ body {
    PERSONAJE
 ================================= */
 
-
 #player {
     position: absolute;
 
@@ -446,6 +445,53 @@ body {
 
 
 /* =================================
+   BOTÓN VISITAR PROYECTO
+================================= */
+
+.project-link {
+    display: inline-block;
+
+    margin-top: 12px;
+    padding: 12px 18px;
+
+    background-color: #65bd68;
+    color: #2b3825;
+
+    border: 3px solid #3d3326;
+    border-radius: 4px;
+
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+
+    text-decoration: none;
+    text-align: center;
+
+    box-shadow: 4px 4px 0 #3d3326;
+
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.15s ease;
+}
+
+.project-link:hover {
+    transform: translate(-2px, -2px);
+
+    box-shadow: 6px 6px 0 #3d3326;
+
+    background-color: #83d885;
+    color: #2b3825;
+}
+
+.project-link:active {
+    transform: translate(2px, 2px);
+
+    box-shadow: 2px 2px 0 #3d3326;
+}
+
+
+/* =================================
    ADAPTACIÓN A MÓVILES
 ================================= */
 
@@ -489,5 +535,10 @@ body {
     #section-content p {
         font-size: 15px;
         line-height: 1.6;
+    }
+
+    .project-link {
+        font-size: 15px;
+        padding: 10px 14px;
     }
 }
