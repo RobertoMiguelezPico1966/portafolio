@@ -101,9 +101,36 @@ const sections = {
         `
     },
     projects: {
-        title: "PROYECTOS",
-        content: "<p>Aquí podrás presentar tus proyectos.</p>"
-    },
+    title: "PROYECTOS",
+    content: `
+        <div class="project-card">
+
+            <h3>DevChallenge2</h3>
+
+            <p>
+                Aplicación web de listas de la compra compartidas.
+                Permite crear listas, gestionar productos y categorías,
+                compartir listas con otros usuarios y clasificar productos
+                automáticamente.
+            </p>
+
+            <p>
+                <strong>Tecnologías:</strong>
+                Laravel · PHP · MySQL · Blade · JavaScript
+            </p>
+
+            <a
+                href="https://devchallenge2.wasmer.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+            >
+                VISITAR PROYECTO ↗
+            </a>
+
+        </div>
+    `
+},
    
     education: {
         title: "FORMACIÓN",
